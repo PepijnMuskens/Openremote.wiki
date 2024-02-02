@@ -9,5 +9,8 @@ Currently there are 3 different types of detection methods you can use when conf
 
 ## Range
 This is the simples method to detect an outlier. To validate a datapoint it will look at a period of time before that datapoint, find the highest and lowest value and add an error margin on top of those values. These new minimum and maximum values will be the limit in which an point will be valid and any value outside these boundaries will be marked as an anomaly. The error margin and period of time the detection method uses can both be changed when configuring the method.
+<img src="[drawing.jpg](https://github.com/PepijnMuskens/Openremote/assets/79635315/196c72e2-eb70-43be-a3cc-c321e12c75c9)" alt="drawing" width="200"/>
 
 ## Change
+The change method works in a similar way to the Range method. It also looks at a previous period of data but instead of checking the value of the datapoints it calculates the difference between all points to get the largest increase and decrease in that period. 
+![image](https://github.com/PepijnMuskens/Openremote/assets/79635315/20d71f48-2130-4714-9e47-2855a02dd47e)
